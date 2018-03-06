@@ -16,4 +16,22 @@ At this point, I was lost as to what to do, and the solution was developed by An
 A larger project I've been working on for the majority of the time is to implement an interface for students to request regrades and discuss the issue with a TA or instructor all through Submitty
 Students can create one request per assignment once a TA grade has been created. 
 The interface on the student side:
-[[requestScreen.PNG]]
+
+![](https://github.com/shailpatels/shailpatels.github.io/blob/master/requestScreen.PNG)
+
+Once a TA or instructor has responded:
+
+![](https://github.com/shailpatels/shailpatels.github.io/blob/master/images/taResponse.PNG)
+
+When creating a request a pop up will show up asking for user input, which displays a "scary" message to discourage frivolous requests:
+
+![](https://github.com/shailpatels/shailpatels.github.io/blob/master/images/regradeBox.PNG)
+
+On the grader side, an alert will be shown in the list of all students:
+
+![](https://github.com/shailpatels/shailpatels.github.io/blob/master/images/alert.png)
+
+So far I've learned a lot about databases and web development by working on this feature, the current method is to give each gradable an flag if a regrade needs to be done, where 1 = regrade complete, 0 is no regrade, and -1 is regrade requested/in process. 
+My next step is to add the private discussion where students can view/edit/and discuss requests with a TA or instructor. By doing this students will no longer need to wait at office hours for a regrade allowing TA's to focus on students who need help and TA's and instructors can complete requests whenever they'd like.
+
+Future plans are to add a feature to disable/enable allowing students to request regrades when setting up a new assignement 
