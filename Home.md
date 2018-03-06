@@ -16,4 +16,4 @@ At this point I was lost as to what to do, and the solution was developed by And
 A larger project I've been working on for the majority of the time is to implement an interface for students to request regrades and discuss the issue with a TA or instructor all through Submitty
 Students can create one request per assignment once a TA grade has been created. 
 The interface on the student side:
-![](https://drive.google.com/file/d/1Fv1ZrsJFn-P0g-MREWjeO_Mle5njB7W_/view?usp=sharing)
+[[requestScreen|ALT TEXT]]
