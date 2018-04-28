@@ -1,10 +1,19 @@
 Blog Posts
 # My work on Submitty so far
 
-###New TA/Instructor Grade interface
+### Verify Grader Feature
+When an undergraduate grader (limited access user) grades an assingment, their names are not displayed on the TA/Instructor grade files. However, students often get confused why no one is listed as a grader and don't know who to contact if there's an issue. A solution to this is a verify grader button which lets a TA verify someone elses grading. This will take the undergrad's name on the grade file and will display whoever verified it. 
+
+### New TA/Instructor Grade interface
 A major update I've been working on is revamping the design of the grade file that students see. The original TA/Instructor view was a preformatted textfile that was hard to read and often ignored by students. It also contained hidden autograder points. Since its was just a textfile some of the information could be outdate in it like late day information. 
 The new design matches the style of the autograding section and puts a greater emphasis on the rubric. It also has the most up to date late usage information. Autograding hidden tests now show the points after TA grading has been done.
 
+TA/Instructor Grading:
+![](https://github.com/shailpatels/shailpatels.github.io/blob/master/images/ta.PNG)
+
+Autograding:
+
+![](https://github.com/shailpatels/shailpatels.github.io/blob/master/images/auto.PNG)
 
 
 ### Uploading Files with strange chars Issue
