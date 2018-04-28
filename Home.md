@@ -1,6 +1,11 @@
 Blog Posts
 # My work on Submitty so far
 
+###New TA/Instructor Grade interface
+A major update I've been working on is revamping the design of the grade file that students see. The original TA/Instructor view was a preformatted textfile that was hard to read and often ignored by students. It also contained hidden autograder points. Since its was just a textfile some of the information could be outdate in it like late day information. 
+The new design matches the style of the autograding section and puts a greater emphasis on the rubric. It also has the most up to date late usage information. Autograding hidden tests now show the points after TA grading has been done.
+
+
 
 ### Uploading Files with strange chars Issue
 Issue: uploading filenames with '+' (and other special chars like &, #. %..etc) would be saved incorrectly which would cause mysql errors when trying display a pdf on Submitty, downloading a file with a broken filename would also download a pdf that could not be opened.
